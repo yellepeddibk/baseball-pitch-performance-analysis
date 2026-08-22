@@ -18,6 +18,7 @@ A data-driven baseball analytics project focused on identifying which pitch attr
 - [Objectives](#objectives)
 - [Project Goals](#project-goals)
 - [Scope](#scope)
+- [Project Structure](#project-structure)
 - [Current Achievements](#current-achievements)
 - [Current Repository Metrics](#current-repository-metrics)
 - [Future Work Roadmap](#future-work-roadmap)
@@ -63,6 +64,17 @@ This question defines the analytical direction of the project and motivates the 
 - Real-time game integration.
 - Fully automated data ingestion pipelines.
 
+## Project Structure
+```text
+baseball-pitch-performance-analysis/
+├── README.md                       # Project overview, goals, and roadmap
+├── LICENSE                         # Repository license
+├── Baseball Pitch Data Thesis.pdf  # Thesis/concept document
+└── Baseball Pitch Data.pdf         # Supporting project document
+```
+
+This structure reflects the current documentation-first phase of the project.
+
 ## Current Achievements
 - ✅ Project thesis and concept documents added to the repository.
 - ✅ Central research question and analytical direction defined.
@@ -104,6 +116,7 @@ This question defines the analytical direction of the project and motivates the 
 - Carson Agan
 - Michael Powers
 - Drake Rega
+- @yellepeddibk — Club President (Project Oversight)
 
 ## License
 This project is licensed under the terms of the [LICENSE](LICENSE) file.
