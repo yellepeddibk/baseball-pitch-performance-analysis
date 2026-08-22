@@ -116,7 +116,7 @@ This structure reflects the current documentation-first phase of the project.
 - Carson Agan
 - Michael Powers
 - Drake Rega
-- @yellepeddibk — Club President (Project Oversight)
+- Bhargav Yellepeddi — Club President (Project Oversight)
 
 ## License
 This project is licensed under the terms of the [LICENSE](LICENSE) file.
