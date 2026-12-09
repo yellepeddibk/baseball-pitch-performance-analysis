@@ -33,6 +33,9 @@ This repository captures a baseball pitch analytics initiative led by:
 - Michael Powers
 - Drake Rega
 
+Overseen by:
+- Bhargav Yellepeddi
+
 The core aim is to evaluate how pitch-level characteristics (for example, spin and velocity) relate to pitch outcomes and overall effectiveness.
 
 ## Problem Statement
